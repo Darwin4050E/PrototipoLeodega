@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Leodega — Prototipo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { font-family: 'Poppins', sans-serif; background: #ECEDF3; color: #111827; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+    .wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px; }
+    .card { max-width: 720px; width: 100%; }
+    .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6b7280; margin-bottom: 10px; }
+    h1 { font-size: 32px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 8px; }
+    .lead { color: #4b5563; font-size: 16px; line-height: 1.55; margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+    a.tile { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 22px 24px; text-decoration: none; color: inherit; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+    a.tile:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -12px rgba(17,24,39,.18); border-color: #d1d5db; }
+    .tile-tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; margin-bottom: 12px; }
+    .tag-web { background: #eef2ff; color: #4338ca; }
+    .tag-app { background: #fef3c7; color: #b45309; }
+    .tile h2 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+    .tile p { font-size: 14px; color: #6b7280; line-height: 1.45; }
+    .foot { margin-top: 28px; font-size: 13px; color: #9ca3af; text-align: center; }
+    .foot code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">Prototipo</div>
+      <h1>Leodega</h1>
+      <p class="lead">Renta de bodegas. Selecciona una de las vistas del prototipo para abrirlo.</p>
+      <div class="grid">
+        <a class="tile" href="Leodega.html">
+          <span class="tile-tag tag-web">Web</span>
+          <h2>Leodega</h2>
+          <p>Plataforma web de renta de bodegas: catálogo, reservas, dashboard y panel de gestión.</p>
+        </a>
+        <a class="tile" href="Leodeguita.html">
+          <span class="tile-tag tag-app">App móvil</span>
+          <h2>Leodeguita</h2>
+          <p>Vista móvil del prototipo dentro de un marco iOS: flujo de app para arrendatarios y gestores.</p>
+        </a>
+      </div>
+      <p class="foot">También: <a href="Modulo%207%20-%20Organizaciones.html" style="color:inherit;text-decoration:underline;">Módulo 7 · Organizaciones</a> &middot; <a href="Style%20Guide.html" style="color:inherit;text-decoration:underline;">Style Guide</a></p>
+    </div>
+  </div>
+</body>
+</html>
